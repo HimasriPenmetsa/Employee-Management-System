@@ -1,0 +1,15 @@
+C:\Users\Himasri\source\repos\EmployeeApp\EmployeeApp\bin\Debug\net10.0\EmployeeApp.exe
+C:\Users\Himasri\source\repos\EmployeeApp\EmployeeApp\bin\Debug\net10.0\EmployeeApp.deps.json
+C:\Users\Himasri\source\repos\EmployeeApp\EmployeeApp\bin\Debug\net10.0\EmployeeApp.runtimeconfig.json
+C:\Users\Himasri\source\repos\EmployeeApp\EmployeeApp\bin\Debug\net10.0\EmployeeApp.dll
+C:\Users\Himasri\source\repos\EmployeeApp\EmployeeApp\bin\Debug\net10.0\EmployeeApp.pdb
+C:\Users\Himasri\source\repos\EmployeeApp\EmployeeApp\obj\Debug\net10.0\EmployeeApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Himasri\source\repos\EmployeeApp\EmployeeApp\obj\Debug\net10.0\EmployeeApp.AssemblyInfoInputs.cache
+C:\Users\Himasri\source\repos\EmployeeApp\EmployeeApp\obj\Debug\net10.0\EmployeeApp.AssemblyInfo.cs
+C:\Users\Himasri\source\repos\EmployeeApp\EmployeeApp\obj\Debug\net10.0\EmployeeApp.csproj.CoreCompileInputs.cache
+C:\Users\Himasri\source\repos\EmployeeApp\EmployeeApp\obj\Debug\net10.0\EmployeeApp.sourcelink.json
+C:\Users\Himasri\source\repos\EmployeeApp\EmployeeApp\obj\Debug\net10.0\EmployeeApp.dll
+C:\Users\Himasri\source\repos\EmployeeApp\EmployeeApp\obj\Debug\net10.0\refint\EmployeeApp.dll
+C:\Users\Himasri\source\repos\EmployeeApp\EmployeeApp\obj\Debug\net10.0\EmployeeApp.pdb
+C:\Users\Himasri\source\repos\EmployeeApp\EmployeeApp\obj\Debug\net10.0\EmployeeApp.genruntimeconfig.cache
+C:\Users\Himasri\source\repos\EmployeeApp\EmployeeApp\obj\Debug\net10.0\ref\EmployeeApp.dll
